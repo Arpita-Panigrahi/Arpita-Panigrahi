@@ -1,45 +1,75 @@
-Here's the fixed, ready-to-paste README.md — no code fences, just raw markdown, and a smoother intro:
-
-```markdown
 # Hey there 👋
 
-**AI/ML Engineer** — turning complex data into products that just work. Python is my native language; shipping is second nature. Remote-native, building from anywhere 🌍
+I'm an **AI/ML Engineer** passionate about turning complex data into intelligent products that actually work. I build scalable machine learning systems, optimize inference pipelines, and create AI solutions that move from notebooks to production.
+
+🌍 **Remote-native | Python-first | Building from anywhere**
 
 ---
 
-### 🧠 The Main Quest
-- 🔬 **Cookin' Models End-to-End:** Data wrangling → training → deployment → monitoring, no cap
-- 🤖 **GenAI Era:** Fine-tuning transformers, building RAG stacks that actually understand context
-- ⚡ **Inference Goes Brrr:** Optimizing real-time APIs for that sub-100ms life
-- 🔁 **Automate or Die:** MLflow tracking, Docker containers, CI/CD for ML—boring stuff done right
+## 🧠 What I Do
 
-### 💅 The Rizz Stack
-- 🐍 **PyTorch > Everything:** Custom architectures, HuggingFace, LangChain, Scikit-learn, FastAPI
-- 📊 **Data Whisperer:** Pandas, NumPy, SQL—I talk to messy data so you don't have to
-- 🧩 **Clean Code Era:** Modular, testable, documented—your future self will thank me
-- 🌍 **Async God Mode:** Deep work across timezones, async comms, zero hand-holding
+### 🔬 End-to-End Machine Learning
+From data preprocessing and feature engineering to model training, deployment, and monitoring — I build complete ML pipelines.
 
-### 🚧 Currently Under Construction
-- 🧪 Domain-specific Transformers that ate niche datasets for breakfast
-- ⚡ Inference engines handling real traffic without sweating
-- 📚 Knowledge graphs + GenAI = systems that reason, not just generate
+### 🤖 Generative AI & LLMs
+Working with transformers, RAG pipelines, fine-tuning, prompt engineering, and context-aware AI systems.
 
-### ☕ The Work-From-Home Lore
-- **Deep Work Fuel:** Chai for flow state, coffee for deploy o'clock
-- **Comms Style:** Async-first. I write docs like I write code—clear, concise, no meetings just to align
-- **Self-Sustaining Arc:** Give me a problem, I'll own the solution. No micromanagement needed.
+### ⚡ High-Performance Inference
+Optimizing APIs and model serving for fast, efficient, real-time predictions.
 
-### 🛠️ Tech Stack (No Printer)
-```
-Python | PyTorch | HuggingFace | LangChain | Scikit-learn
-Pandas | NumPy | SQL | FastAPI | Docker | MLflow
-NLP | Computer Vision | RAG | Deep Learning | MLOps
-```
+### 🔁 MLOps & Automation
+Building reproducible ML systems with experiment tracking, containerization, CI/CD, and deployment workflows.
 
 ---
 
-<p align="center">
-  <b>Looking for a remote crew that gets it. Let's build something that ships, scales, and stays online.</b><br>
-  <i>Sliding into production like... 🚀</i>
-</p>
-```
+## 🛠️ Tech Stack
+
+### **Languages & Frameworks**
+`Python` `PyTorch` `Scikit-learn` `FastAPI`
+
+### **LLMs & AI**
+`Transformers` `HuggingFace` `LangChain` `RAG` `NLP` `Deep Learning`
+
+### **Data & Backend**
+`Pandas` `NumPy` `SQL`
+
+### **Deployment & MLOps**
+`Docker` `MLflow` `CI/CD`
+
+### **Domains**
+`Computer Vision` `Natural Language Processing` `Machine Learning` `AI Engineering`
+
+---
+
+## 🚧 Currently Building
+
+- 🧪 Domain-specific AI systems trained on niche datasets  
+- ⚡ Real-time inference pipelines that scale under production traffic  
+- 📚 Knowledge graph + GenAI systems for contextual reasoning  
+
+---
+
+## ☕ Work Style
+
+- **Deep Work First:** Focused execution with strong ownership  
+- **Async Communication:** Clear documentation, efficient collaboration, fewer unnecessary meetings  
+- **Problem Solver Mindset:** Give me a challenge, and I’ll own the solution end-to-end  
+
+---
+
+## 📈 Current Focus
+
+- Building production-grade AI systems  
+- Scaling LLM applications and RAG architectures  
+- Improving inference efficiency and deployment workflows  
+- Exploring practical AI for real-world impact  
+
+---
+
+<div align="center">
+
+### 🚀 Open to Remote Opportunities
+
+**Interested in building AI products that ship, scale, and solve real problems.**
+
+</div>
