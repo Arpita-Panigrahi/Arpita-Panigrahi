@@ -1,39 +1,45 @@
-# Hey there 👋 I'm Arpita!
+Here's the fixed, ready-to-paste README.md — no code fences, just raw markdown, and a smoother intro:
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Role-AI%2FML%20Engineer-blueviolet?style=for-the-badge&logo=brainly" />
-  <img src="https://img.shields.io/badge/Focus-LLMs%20%26%20MLOps-orange?style=for-the-badge&logo=python" />
-  <img src="https://img.shields.io/badge/Vibe-Always%20Building-success?style=for-the-badge&logo=rocket" />
-</p>
+```markdown
+# Hey there 👋
 
-I’m an **AI/ML Engineer** 🧠✨ dedicated to translating complex data into digital intuition. While I’m a native speaker of JavaScript 💻, my core logic is written in the Pythonic world of AI 🐍.
-
-I specialize in bridging the gap between research and reality. From engineering robust **MLOps pipelines** to deploying scalable models into production environments, I’m here to build the intelligent infrastructure of tomorrow 🚀.
+**AI/ML Engineer** — turning complex data into products that just work. Python is my native language; shipping is second nature. Remote-native, building from anywhere 🌍
 
 ---
 
-### 🧪 My Lab Stats
-- **⚙️ The Workflow:** End-to-end model development—from messy data wrangling to automated deployment.
-- **🎯 The Focus:** Generative AI, NLP, and making sure machine intelligence solves human-centric problems.
-- **⚡ The Vibe:** Optimizing hyperparameters by day, unraveling Indian mythology by night.
+### 🧠 The Main Quest
+- 🔬 **Cookin' Models End-to-End:** Data wrangling → training → deployment → monitoring, no cap
+- 🤖 **GenAI Era:** Fine-tuning transformers, building RAG stacks that actually understand context
+- ⚡ **Inference Goes Brrr:** Optimizing real-time APIs for that sub-100ms life
+- 🔁 **Automate or Die:** MLflow tracking, Docker containers, CI/CD for ML—boring stuff done right
 
-### 🏗️ Currently Building
-- 🤖 Fine-tuning Transformer-based architectures for niche datasets.
-- 📈 Scaling inference engines for real-time AI applications.
-- 📚 Exploring the intersection of ancient wisdom and modern algorithms.
+### 💅 The Rizz Stack
+- 🐍 **PyTorch > Everything:** Custom architectures, HuggingFace, LangChain, Scikit-learn, FastAPI
+- 📊 **Data Whisperer:** Pandas, NumPy, SQL—I talk to messy data so you don't have to
+- 🧩 **Clean Code Era:** Modular, testable, documented—your future self will thank me
+- 🌍 **Async God Mode:** Deep work across timezones, async comms, zero hand-holding
+
+### 🚧 Currently Under Construction
+- 🧪 Domain-specific Transformers that ate niche datasets for breakfast
+- ⚡ Inference engines handling real traffic without sweating
+- 📚 Knowledge graphs + GenAI = systems that reason, not just generate
+
+### ☕ The Work-From-Home Lore
+- **Deep Work Fuel:** Chai for flow state, coffee for deploy o'clock
+- **Comms Style:** Async-first. I write docs like I write code—clear, concise, no meetings just to align
+- **Self-Sustaining Arc:** Give me a problem, I'll own the solution. No micromanagement needed.
+
+### 🛠️ Tech Stack (No Printer)
+```
+Python | PyTorch | HuggingFace | LangChain | Scikit-learn
+Pandas | NumPy | SQL | FastAPI | Docker | MLflow
+NLP | Computer Vision | RAG | Deep Learning | MLOps
+```
 
 ---
-
-### ☕ Off-screen Context
-- **State Management:** Chai for deep work, Coffee for deployments.
-- **Latent Space:** Syncing my reality with high-fidelity playlists.
-- **Pattern Recognition:** Decoding the intricate mysteries of Indian mythology.
 
 <p align="center">
-  <br>
-  <b>Let’s connect, collaborate, and create something unforgettable 💫</b><br>
-  <i>Training the future, one epoch at a time!</i> 🚀
+  <b>Looking for a remote crew that gets it. Let's build something that ships, scales, and stays online.</b><br>
+  <i>Sliding into production like... 🚀</i>
 </p>
-
-# 💻 Tech Stack:
-Python, PyTorch, Scikit-learn, Pandas, NumPy, LangChain, HuggingFace, SQL, Machine Learning, Deep Learning, Computer Vision, NLP, MLflow, Docker, RAG
+```
