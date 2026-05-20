@@ -1,68 +1,73 @@
 # Hey there 👋
 
-I'm an **AI/ML Engineer** passionate about turning complex data into intelligent products that actually work. I build scalable machine learning systems, optimize inference pipelines, and create AI solutions that move from notebooks to production.
+I'm an **AI/ML Engineer** passionate about building intelligent systems that go from **data → deployment**. I enjoy solving real-world problems using **Machine Learning, Generative AI, and scalable backend systems**.
 
-🌍 **Remote-native | Python-first | Building from anywhere**
+🌍 **Remote-native** | 🐍 **Python-first** | ⚡ **Production-focused**
 
 ---
 
 ## 🧠 What I Do
 
 ### 🔬 End-to-End Machine Learning
-From data preprocessing and feature engineering to model training, deployment, and monitoring — I build complete ML pipelines.
+Building complete ML pipelines — from data preprocessing and feature engineering to training, evaluation, deployment, and monitoring.
 
 ### 🤖 Generative AI & LLMs
-Working with transformers, RAG pipelines, fine-tuning, prompt engineering, and context-aware AI systems.
+Working with **Transformers, RAG systems, fine-tuning, prompt engineering, and context-aware AI applications**.
 
-### ⚡ High-Performance Inference
-Optimizing APIs and model serving for fast, efficient, real-time predictions.
+### ⚡ High-Performance AI Systems
+Designing fast, scalable APIs and inference pipelines for **real-time predictions and low-latency AI systems**.
 
 ### 🔁 MLOps & Automation
-Building reproducible ML systems with experiment tracking, containerization, CI/CD, and deployment workflows.
+Creating reproducible workflows using **MLflow, Docker, CI/CD, experiment tracking, and deployment automation**.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### **Languages & Frameworks**
-`Python` `PyTorch` `Scikit-learn` `FastAPI`
+### **Languages & Core**
+`Python` `SQL`
 
-### **LLMs & AI**
-`Transformers` `HuggingFace` `LangChain` `RAG` `NLP` `Deep Learning`
+### **Machine Learning & AI**
+`PyTorch` `Scikit-learn` `Transformers` `HuggingFace` `LangChain`
 
-### **Data & Backend**
-`Pandas` `NumPy` `SQL`
+### **Data Science**
+`Pandas` `NumPy` `Feature Engineering` `Data Analysis`
 
-### **Deployment & MLOps**
-`Docker` `MLflow` `CI/CD`
+### **Backend & Deployment**
+`FastAPI` `Docker` `MLflow` `REST APIs` `CI/CD`
 
 ### **Domains**
-`Computer Vision` `Natural Language Processing` `Machine Learning` `AI Engineering`
+`Natural Language Processing (NLP)`  
+`Computer Vision`  
+`Deep Learning`  
+`RAG Systems`  
+`MLOps`
 
 ---
 
-## 🚧 Currently Building
+## 🚧 Currently Exploring
 
 - 🧪 Domain-specific AI systems trained on niche datasets  
-- ⚡ Real-time inference pipelines that scale under production traffic  
-- 📚 Knowledge graph + GenAI systems for contextual reasoning  
+- ⚡ Production-grade inference pipelines for real-world traffic  
+- 📚 Knowledge Graph + GenAI systems for contextual reasoning  
+- 🤖 Better ways to deploy and optimize LLM applications  
 
 ---
 
-## ☕ Work Style
+## 💡 Work Style
 
-- **Deep Work First:** Focused execution with strong ownership  
-- **Async Communication:** Clear documentation, efficient collaboration, fewer unnecessary meetings  
-- **Problem Solver Mindset:** Give me a challenge, and I’ll own the solution end-to-end  
+- **Deep Work First** → Focused execution with strong ownership  
+- **Async Communication** → Clear documentation and efficient collaboration  
+- **Problem Solver Mindset** → I like owning solutions end-to-end  
 
 ---
 
 ## 📈 Current Focus
 
-- Building production-grade AI systems  
-- Scaling LLM applications and RAG architectures  
-- Improving inference efficiency and deployment workflows  
-- Exploring practical AI for real-world impact  
+- Scaling AI systems for production  
+- Building efficient **RAG and LLM applications**  
+- Improving inference speed and deployment workflows  
+- Solving practical problems with Machine Learning
 
 ---
 
@@ -70,6 +75,8 @@ Building reproducible ML systems with experiment tracking, containerization, CI/
 
 ### 🚀 Open to Remote Opportunities
 
-**Interested in building AI products that ship, scale, and solve real problems.**
+**Interested in building AI products that ship, scale, and solve real-world problems.**
+
+*Always learning. Always building.*
 
 </div>
