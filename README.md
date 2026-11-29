@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Arpita Panigrahi — teaching machines to be useful"/>
+<img src="assets/header.svg" width="100%" alt="Arpita Panigrahi — I build AI systems and automate the rest"/>
 
 <a href="https://github.com/Arpita-Panigrahi"><img src="https://img.shields.io/badge/GitHub-4a1c28?style=for-the-badge&logo=github&logoColor=f1e4e6"/></a>
 <a href="https://x.com/arpitaexecutes"><img src="https://img.shields.io/badge/X-4a1c28?style=for-the-badge&logo=x&logoColor=f1e4e6"/></a>
@@ -49,18 +49,10 @@ turn research ideas into working AI systems
 
 <img src="https://img.shields.io/badge/Python-4a1c28?style=for-the-badge&logo=python&logoColor=f1e4e6"/>
 <img src="https://img.shields.io/badge/PyTorch-4a1c28?style=for-the-badge&logo=pytorch&logoColor=f1e4e6"/>
-<img src="https://img.shields.io/badge/TensorFlow-4a1c28?style=for-the-badge&logo=tensorflow&logoColor=f1e4e6"/>
-<img src="https://img.shields.io/badge/Keras-4a1c28?style=for-the-badge&logo=keras&logoColor=f1e4e6"/>
-<img src="https://img.shields.io/badge/scikit--learn-4a1c28?style=for-the-badge&logo=scikitlearn&logoColor=f1e4e6"/>
 <img src="https://img.shields.io/badge/Hugging%20Face-4a1c28?style=for-the-badge&logo=huggingface&logoColor=f1e4e6"/>
-<img src="https://img.shields.io/badge/XGBoost-4a1c28?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Docker-4a1c28?style=for-the-badge&logo=docker&logoColor=f1e4e6"/>
 <img src="https://img.shields.io/badge/AWS-4a1c28?style=for-the-badge&logo=amazonaws&logoColor=f1e4e6"/>
-<img src="https://img.shields.io/badge/GCP-4a1c28?style=for-the-badge&logo=googlecloud&logoColor=f1e4e6"/>
-<img src="https://img.shields.io/badge/MLflow-4a1c28?style=for-the-badge&logo=mlflow&logoColor=f1e4e6"/>
 <img src="https://img.shields.io/badge/n8n-4a1c28?style=for-the-badge&logo=n8n&logoColor=f1e4e6"/>
-<img src="https://img.shields.io/badge/Java-4a1c28?style=for-the-badge&logo=openjdk&logoColor=f1e4e6"/>
-<img src="https://img.shields.io/badge/SQL-4a1c28?style=for-the-badge&logo=mysql&logoColor=f1e4e6"/>
 
 <div align="center"><img src="assets/divider.svg" width="100%"/></div>
 
