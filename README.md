@@ -29,33 +29,18 @@ turn research ideas into working AI systems
 
 ### 🧠 what I work on
 
-<table width="100%">
-<tr><th width="33%" align="left">agents &amp; LLM apps</th><th width="33%" align="left">deep learning</th><th width="33%" align="left">building</th></tr>
-<tr>
-<td valign="top">RAG pipelines<br>tool use<br>orchestration<br>agentic workflows</td>
-<td valign="top">computer vision<br>NLP<br>paper implementation</td>
-<td valign="top">model experiments<br>AI apps<br>automation<br>API integration</td>
-</tr>
-</table>
+<img src="assets/work.svg" width="100%"/>
 
 <div align="center"><img src="assets/divider.svg" width="100%"/></div>
 
 ### ⚙️ arsenal
 
-<table width="100%">
-<tr><th width="33%" align="left">languages</th><th width="33%" align="left">ml / ai</th><th width="33%" align="left">engineering</th></tr>
-<tr><td valign="top"><img src="https://img.shields.io/badge/Python-4a1c28?style=flat-square&logo=python&logoColor=f1e4e6"/> <img src="https://img.shields.io/badge/Java-4a1c28?style=flat-square&logo=openjdk&logoColor=f1e4e6"/> <img src="https://img.shields.io/badge/JavaScript-4a1c28?style=flat-square&logo=javascript&logoColor=f1e4e6"/> <img src="https://img.shields.io/badge/SQL-4a1c28?style=flat-square&logo=mysql&logoColor=f1e4e6"/></td><td valign="top"><img src="https://img.shields.io/badge/PyTorch-4a1c28?style=flat-square&logo=pytorch&logoColor=f1e4e6"/> <img src="https://img.shields.io/badge/TensorFlow-4a1c28?style=flat-square&logo=tensorflow&logoColor=f1e4e6"/> <img src="https://img.shields.io/badge/Keras-4a1c28?style=flat-square&logo=keras&logoColor=f1e4e6"/> <img src="https://img.shields.io/badge/scikit--learn-4a1c28?style=flat-square&logo=scikitlearn&logoColor=f1e4e6"/> <img src="https://img.shields.io/badge/Hugging%20Face-4a1c28?style=flat-square&logo=huggingface&logoColor=f1e4e6"/> <img src="https://img.shields.io/badge/XGBoost-4a1c28?style=flat-square"/></td><td valign="top"><img src="https://img.shields.io/badge/Docker-4a1c28?style=flat-square&logo=docker&logoColor=f1e4e6"/> <img src="https://img.shields.io/badge/AWS-4a1c28?style=flat-square&logo=amazonaws&logoColor=f1e4e6"/> <img src="https://img.shields.io/badge/GCP-4a1c28?style=flat-square&logo=googlecloud&logoColor=f1e4e6"/> <img src="https://img.shields.io/badge/MLflow-4a1c28?style=flat-square&logo=mlflow&logoColor=f1e4e6"/> <img src="https://img.shields.io/badge/n8n-4a1c28?style=flat-square&logo=n8n&logoColor=f1e4e6"/></td></tr>
-</table>
+<img src="assets/arsenal.svg" width="100%"/>
 
 <div align="center"><img src="assets/divider.svg" width="100%"/></div>
 
-### 🔥 latest build · 📡 signal
+### 🔥 latest build
 
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Arpita-Panigrahi&repo=Sonar-Based-Mine-Detection-System&bg_color=1a0a10&title_color=f3b4c0&text_color=cdb4b9&icon_color=c9576f&border_color=5e1a2d&border_radius=14"/>
-<img width="48%" src="https://streak-stats.demolab.com?user=Arpita-Panigrahi&background=1a0a10&ring=c9576f&fire=f3b4c0&currStreakNum=f3b4c0&sideNums=cdb4b9&currStreakLabel=f3b4c0&sideLabels=cdb4b9&dates=9c7f86&stroke=5e1a2d&border=5e1a2d&border_radius=14"/>
-
-</div>
+<a href="https://github.com/Arpita-Panigrahi/Sonar-Based-Mine-Detection-System"><img src="assets/project.svg" width="100%"/></a>
 
 <img src="assets/footer.svg" width="100%"/>
