@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 <!-- Add your banner image to the repository as assets/profile-banner.png -->
@@ -118,4 +117,3 @@ My approach combines research exploration with hands-on implementation — under
 <sub>Research · Projects · Insights · Dreams</sub>
 
 </div>
-```
