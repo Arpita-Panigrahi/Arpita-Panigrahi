@@ -37,10 +37,4 @@ turn research ideas into working AI systems
 
 <img src="assets/arsenal.svg" width="100%"/>
 
-<div align="center"><img src="assets/divider.svg" width="100%"/></div>
-
-### 🔥 latest build
-
-<a href="https://github.com/Arpita-Panigrahi/Sonar-Based-Mine-Detection-System"><img src="assets/project.svg" width="100%"/></a>
-
 <img src="assets/footer.svg" width="100%"/>
