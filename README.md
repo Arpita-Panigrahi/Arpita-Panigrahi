@@ -4,7 +4,7 @@
 
 <a href="https://github.com/Arpita-Panigrahi"><img src="https://img.shields.io/badge/GitHub-4a1c28?style=for-the-badge&logo=github&logoColor=f1e4e6"/></a>
 <a href="https://x.com/arpitaexecutes"><img src="https://img.shields.io/badge/X-4a1c28?style=for-the-badge&logo=x&logoColor=f1e4e6"/></a>
-<a href="mailto:arpitapanigrahip@gmail.com"><img src="https://img.shields.io/badge/Email-7a2036?style=for-the-badge&logo=gmail&logoColor=f1e4e6"/></a>
+<a href="mailto:arpitapanigrahip@gmail.com"><img src="https://img.shields.io/badge/Email-4a1c28?style=for-the-badge&logo=gmail&logoColor=f1e4e6"/></a>
 
 <img src="assets/divider.svg" width="100%"/>
 
