@@ -1,82 +1,121 @@
-# Hey there 👋
+```markdown
+<div align="center">
 
-I'm an **AI/ML Engineer** passionate about building intelligent systems that go from **data → deployment**. I enjoy solving real-world problems using **Machine Learning, Generative AI, and scalable backend systems**.
+<!-- Add your banner image to the repository as assets/profile-banner.png -->
+<img src="assets/profile-banner.png" width="100%" alt="Arpita Panigrahi — AI Engineer building agentic systems"/>
 
-🌍 **Remote-native** | 🐍 **Python-first** | ⚡ **Production-focused**
+<br/>
 
----
+<h1>Hi, I'm Arpita 👋</h1>
 
-## 🧠 What I Do
+<h3>AI Engineer · Agentic Systems · Applied AI</h3>
 
-### 🔬 End-to-End Machine Learning
-Building complete ML pipelines — from data preprocessing and feature engineering to training, evaluation, deployment, and monitoring.
+<p>
+  M.Tech CSE (AI/ML) student building intelligent applications
+  at the intersection of research and engineering.
+</p>
 
-### 🤖 Generative AI & LLMs
-Working with **Transformers, RAG systems, fine-tuning, prompt engineering, and context-aware AI applications**.
+<p>
+  <a href="https://x.com/arpitaexecutes">
+    <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" />
+  </a>
+  <a href="mailto:arpitapanigrahip@gmail.com">
+    <img src="https://img.shields.io/badge/Email-6C63FF?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/Arpita-Panigrahi">
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" />
+  </a>
+</p>
 
-### ⚡ High-Performance AI Systems
-Designing fast, scalable APIs and inference pipelines for **real-time predictions and low-latency AI systems**.
-
-### 🔁 MLOps & Automation
-Creating reproducible workflows using **MLflow, Docker, CI/CD, experiment tracking, and deployment automation**.
-
----
-
-## 🛠️ Tech Stack
-
-### **Languages & Core**
-`Python` `SQL`
-
-### **Machine Learning & AI**
-`PyTorch` `Scikit-learn` `Transformers` `HuggingFace` `LangChain`
-
-### **Data Science**
-`Pandas` `NumPy` `Feature Engineering` `Data Analysis`
-
-### **Backend & Deployment**
-`FastAPI` `Docker` `MLflow` `REST APIs` `CI/CD`
-
-### **Domains**
-`Natural Language Processing (NLP)`  
-`Computer Vision`  
-`Deep Learning`  
-`RAG Systems`  
-`MLOps`
+</div>
 
 ---
 
-## 🚧 Currently Exploring
+## About
 
-- 🧪 Domain-specific AI systems trained on niche datasets  
-- ⚡ Production-grade inference pipelines for real-world traffic  
-- 📚 Knowledge Graph + GenAI systems for contextual reasoning  
-- 🤖 Better ways to deploy and optimize LLM applications  
+I work across machine learning, deep learning, and AI application development, with a growing focus on **LLM-powered applications and agentic systems**.
 
----
+My approach combines research exploration with hands-on implementation — understanding how models work, experimenting with architectures, and building systems that solve practical problems.
 
-## 💡 Work Style
-
-- **Deep Work First** → Focused execution with strong ownership  
-- **Async Communication** → Clear documentation and efficient collaboration  
-- **Problem Solver Mindset** → I like owning solutions end-to-end  
+| Focus | Areas |
+|:--|:--|
+| **AI Engineering** | LLM applications, RAG, agentic workflows |
+| **Research** | Deep learning, computer vision, NLP |
+| **Development** | Model experimentation, AI application development |
+| **Interests** | Research implementation, open-source, AI systems |
 
 ---
 
-## 📈 Current Focus
+## Selected Projects
 
-- Scaling AI systems for production  
-- Building efficient **RAG and LLM applications**  
-- Improving inference speed and deployment workflows  
-- Solving practical problems with Machine Learning
+<div align="center">
+
+<!-- Replace these placeholders with your actual repository names -->
+
+<a href="https://github.com/Arpita-Panigrahi">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Arpita-Panigrahi&repo=REPOSITORY_NAME_1&theme=github_dark&hide_border=true" />
+</a>
+
+<a href="https://github.com/Arpita-Panigrahi">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Arpita-Panigrahi&repo=REPOSITORY_NAME_2&theme=github_dark&hide_border=true" />
+</a>
+
+</div>
+
+---
+
+## Technical Stack
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql&theme=dark" />
+
+### AI / Machine Learning
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
+
+### Tools & Engineering
+<img src="https://skillicons.dev/icons?i=git,github,docker,aws,gcp,vscode&theme=dark" />
+
+</div>
+
+<details>
+<summary><b>More technologies</b></summary>
+<br/>
+
+| Category | Technologies |
+|:--|:--|
+| ML / DL | Keras, XGBoost, Hugging Face Transformers |
+| Computer Vision | CNNs, Vision Transformers, Transfer Learning |
+| Data | NumPy, Pandas, Matplotlib, Seaborn |
+| Visualization | Power BI, Tableau |
+| MLOps | MLflow, GitHub Actions |
+| Automation | n8n, Make, Zapier |
+| Productivity | Jira, Notion |
+
+</details>
+
+---
+
+## GitHub
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arpita-Panigrahi&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=Arpita-Panigrahi&theme=github-dark-blue&hide_border=true" />
+
+<br/>
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arpita-Panigrahi&layout=compact&theme=github_dark&hide_border=true" />
+
+</div>
 
 ---
 
 <div align="center">
 
-### 🚀 Open to Remote Opportunities
-
-**Interested in building AI products that ship, scale, and solve real-world problems.**
-
-*Always learning. Always building.*
+<sub>Research · Projects · Insights · Dreams</sub>
 
 </div>
+```
