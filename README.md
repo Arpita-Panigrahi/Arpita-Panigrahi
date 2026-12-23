@@ -4,17 +4,9 @@
   <img alt="Arpita-Panigrahi's GitHub profile" src="dark_mode.svg" />
 </picture>
 
-<div align="center">
+## teaching machines to be useful.
 
-<img src="assets/header.svg" width="100%" alt="Arpita Panigrahi — I build AI systems and automate the rest"/>
-
-<a href="https://github.com/Arpita-Panigrahi"><img src="https://img.shields.io/badge/GitHub-4a1c28?style=for-the-badge&logo=github&logoColor=f1e4e6"/></a>
-<a href="https://x.com/arpitaexecutes"><img src="https://img.shields.io/badge/X-4a1c28?style=for-the-badge&logo=x&logoColor=f1e4e6"/></a>
-<a href="mailto:arpitapanigrahip@gmail.com"><img src="https://img.shields.io/badge/Email-4a1c28?style=for-the-badge&logo=gmail&logoColor=f1e4e6"/></a>
-
-<img src="assets/divider.svg" width="100%"/>
-
-</div>
+`> llm apps · agents · rag · vision`
 
 ### 🩸 boot sequence
 
@@ -31,16 +23,38 @@ arpita@lab:~$ echo $MISSION
 turn research ideas into working AI systems
 ```
 
-<div align="center"><img src="assets/divider.svg" width="100%"/></div>
-
 ### 🧠 what I work on
 
-<img src="assets/work.svg" width="100%"/>
-
-<div align="center"><img src="assets/divider.svg" width="100%"/></div>
+| agents & LLM apps | deep learning | building |
+| --- | --- | --- |
+| RAG pipelines | computer vision | model experiments |
+| tool use | NLP | AI apps |
+| orchestration | paper implementation | automation |
+| agentic workflows | | API integration |
 
 ### ⚙️ arsenal
 
-<img src="assets/arsenal.svg" width="100%"/>
+| languages | ml / ai | engineering |
+| --- | --- | --- |
+| Python | PyTorch | Docker |
+| Java | TensorFlow | AWS |
+| JavaScript | Keras | GCP |
+| SQL | scikit-learn | MLflow |
+| | Hugging Face | n8n |
+| | XGBoost | |
 
-<img src="assets/footer.svg" width="100%"/>
+### 📂 selected work
+
+**[receipt-reader](https://github.com/Arpita-Panigrahi/receipt-reader)**<br>
+`receipt photo → validated data`<br>
+Gemini Vision, Pydantic and Streamlit. 98.1% field-level accuracy on 20 CORD v2 receipts (development set).
+
+**[cervical-cell-classification](https://github.com/Arpita-Panigrahi/cervical-cancer-classification-efficientnet)**<br>
+`cell image → one of 5 classes`<br>
+Fine-tuned EfficientNet-B6 on SIPaKMeD. 95.75% accuracy.
+
+---
+
+research · projects · insights · dreams
+
+[email](mailto:arpitapanigrahip@gmail.com) · [x](https://x.com/arpitaexecutes)
