@@ -1,60 +1,35 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="Arpita-Panigrahi's GitHub profile" src="dark_mode.svg" />
+  <img alt="Arpita-Panigrahi's GitHub profile" src="dark_mode.svg" width="100%" />
 </picture>
 
-## teaching machines to be useful.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="theme/about_dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="theme/about_light.svg" />
+  <img alt="teaching machines to be useful. . Focus:llm apps · agents · rag · vision Boot Sequence . whoami:AI engineer · M.Tech CSE (AI/ML) . Building:LLM apps + agentic systems . Reading:papers, then re-implementing them . Shipping:things that actually run . $MISSION:turn research ideas into working AI systems What I Work On . Agents &amp; LLM apps:RAG pipelines · tool use · orchestration · agentic workflows . Deep learning:computer vision · NLP · paper implementation . Building:model experiments · AI apps · automation · API integration Arsenal . Languages:Python · Java · JavaScript · SQL . ML / AI:PyTorch · TensorFlow · Keras · scikit-learn · Hugging Face · XGBoost . Engineering:Docker · AWS · GCP · MLflow · n8n" src="theme/about_dark.svg" width="100%" />
+</picture>
 
-`> llm apps · agents · rag · vision`
+<a href="https://github.com/Arpita-Panigrahi/receipt-reader">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="theme/receipt_dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="theme/receipt_light.svg" />
+  <img alt="receipt-reader . Flow:receipt photo → validated data . Stack:Gemini Vision · Pydantic · Streamlit . Accuracy:98.1% field-level on 20 CORD v2 receipts (dev set)" src="theme/receipt_dark.svg" width="100%" />
+</picture>
+</a>
 
-### 🩸 boot sequence
+<a href="https://github.com/Arpita-Panigrahi/cervical-cancer-classification-efficientnet">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="theme/cervical_dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="theme/cervical_light.svg" />
+  <img alt="cervical-cell-classification . Flow:cell image → one of 5 classes . Model:fine-tuned EfficientNet-B6 on SIPaKMeD . Accuracy:95.75%" src="theme/cervical_dark.svg" width="100%" />
+</picture>
+</a>
 
-```bash
-arpita@lab:~$ whoami
-arpita — AI engineer · M.Tech CSE (AI/ML)
-
-arpita@lab:~$ cat now.txt
-building   →  LLM apps + agentic systems
-reading    →  papers, then re-implementing them
-shipping   →  things that actually run
-
-arpita@lab:~$ echo $MISSION
-turn research ideas into working AI systems
-```
-
-### 🧠 what I work on
-
-| agents & LLM apps | deep learning | building |
-| --- | --- | --- |
-| RAG pipelines | computer vision | model experiments |
-| tool use | NLP | AI apps |
-| orchestration | paper implementation | automation |
-| agentic workflows | | API integration |
-
-### ⚙️ arsenal
-
-| languages | ml / ai | engineering |
-| --- | --- | --- |
-| Python | PyTorch | Docker |
-| Java | TensorFlow | AWS |
-| JavaScript | Keras | GCP |
-| SQL | scikit-learn | MLflow |
-| | Hugging Face | n8n |
-| | XGBoost | |
-
-### 📂 selected work
-
-**[receipt-reader](https://github.com/Arpita-Panigrahi/receipt-reader)**<br>
-`receipt photo → validated data`<br>
-Gemini Vision, Pydantic and Streamlit. 98.1% field-level accuracy on 20 CORD v2 receipts (development set).
-
-**[cervical-cell-classification](https://github.com/Arpita-Panigrahi/cervical-cancer-classification-efficientnet)**<br>
-`cell image → one of 5 classes`<br>
-Fine-tuned EfficientNet-B6 on SIPaKMeD. 95.75% accuracy.
-
----
-
-research · projects · insights · dreams
-
-[email](mailto:arpitapanigrahip@gmail.com) · [x](https://x.com/arpitaexecutes)
+<a href="https://x.com/arpitaexecutes">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="theme/footer_dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="theme/footer_light.svg" />
+  <img alt="Say Hi . X:x.com/arpitaexecutes . Here for:research · projects · insights · dreams" src="theme/footer_dark.svg" width="100%" />
+</picture>
+</a>
