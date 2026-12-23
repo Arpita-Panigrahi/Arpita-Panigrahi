@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="Arpita-Panigrahi's GitHub profile" src="dark_mode.svg" />
+</picture>
+
 <div align="center">
 
 <img src="assets/header.svg" width="100%" alt="Arpita Panigrahi — I build AI systems and automate the rest"/>
